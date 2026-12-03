@@ -1,37 +1,97 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-27T06:48:52.203095+00:00",
+  "generated_at": "2026-12-03T06:19:37.409084+00:00",
   "provider": "akshare",
   "experimental": true,
-  "status": "失败",
+  "status": "正常",
   "market_open_check": true,
   "interval_minutes": 15,
-  "successful_count": 0,
+  "successful_count": 5,
   "monitored_count": 5,
   "new_risk_count": 0,
-  "quotes": [],
-  "errors": [
+  "quotes": [
     {
       "symbol": "510300.SHH",
-      "message": "AKShare 15分钟线失败: ConnectionError"
+      "name": "沪深300ETF华泰柏瑞",
+      "price": 4.131,
+      "previous_close": 4.151,
+      "open": 4.137,
+      "high": 4.153,
+      "low": 4.123,
+      "change_percent": -0.48181161165983255,
+      "volume": 4429913.0,
+      "amount": 1833667461.0,
+      "updated_at": "2026-12-03T14:30:00+08:00",
+      "provider": "akshare",
+      "experimental": true,
+      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
     },
     {
       "symbol": "510500.SHH",
-      "message": "AKShare 15分钟线失败: ConnectionError"
+      "name": "中证500ETF南方",
+      "price": 6.648,
+      "previous_close": 6.605,
+      "open": 6.594,
+      "high": 6.699,
+      "low": 6.581,
+      "change_percent": 0.6510219530658556,
+      "volume": 2925094.0,
+      "amount": 1946008299.0,
+      "updated_at": "2026-12-03T14:30:00+08:00",
+      "provider": "akshare",
+      "experimental": true,
+      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
     },
     {
       "symbol": "512890.SHH",
-      "message": "AKShare 15分钟线失败: ConnectionError"
+      "name": "红利低波ETF华泰柏瑞",
+      "price": 1.237,
+      "previous_close": 1.241,
+      "open": 1.24,
+      "high": 1.246,
+      "low": 1.233,
+      "change_percent": -0.3223207091055613,
+      "volume": 5170034.0,
+      "amount": 640366795.0,
+      "updated_at": "2026-12-03T14:30:00+08:00",
+      "provider": "akshare",
+      "experimental": true,
+      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
     },
     {
       "symbol": "159915.SHZ",
-      "message": "AKShare 15分钟线失败: ConnectionError"
+      "name": "创业板ETF易方达",
+      "price": 2.485,
+      "previous_close": 2.5,
+      "open": 2.48,
+      "high": 2.521,
+      "low": 2.472,
+      "change_percent": -0.6000000000000005,
+      "volume": 36278418.0,
+      "amount": 9056180024.0,
+      "updated_at": "2026-12-03T14:30:00+08:00",
+      "provider": "akshare",
+      "experimental": true,
+      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
     },
     {
       "symbol": "518880.SHH",
-      "message": "AKShare 15分钟线失败: ConnectionError"
+      "name": "黄金ETF华安",
+      "price": 7.448,
+      "previous_close": 7.348,
+      "open": 7.418,
+      "high": 7.492,
+      "low": 7.406,
+      "change_percent": 1.3609145345672369,
+      "volume": 5005065.0,
+      "amount": 3728847740.0,
+      "updated_at": "2026-12-03T14:30:00+08:00",
+      "provider": "akshare",
+      "experimental": true,
+      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
     }
   ],
+  "errors": [],
   "delay_note": "AKShare 聚合公开网页行情，仅作实验性辅助，可能延迟、中断或发生字段变化。",
   "disclaimer": "分析结果不构成投资建议，任何指标都无法保证盈利。"
 }
