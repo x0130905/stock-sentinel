@@ -1,64 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:49:16.302880+00:00",
+  "generated_at": "2026-12-04T05:53:12.503429+00:00",
   "provider": "akshare",
   "experimental": true,
-  "status": "部分失败",
+  "status": "失败",
   "market_open_check": true,
   "interval_minutes": 15,
-  "successful_count": 3,
+  "successful_count": 0,
   "monitored_count": 5,
-  "new_risk_count": 1,
-  "quotes": [
-    {
-      "symbol": "512890.SHH",
-      "name": "红利低波ETF华泰柏瑞",
-      "price": 1.235,
-      "previous_close": 1.238,
-      "open": 1.237,
-      "high": 1.239,
-      "low": 1.228,
-      "change_percent": -0.24232633279481774,
-      "volume": 2884199.0,
-      "amount": 355614382.0,
-      "updated_at": "2026-12-04T11:00:00+08:00",
-      "provider": "akshare",
-      "experimental": true,
-      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
-    },
-    {
-      "symbol": "159915.SHZ",
-      "name": "创业板ETF易方达",
-      "price": 2.462,
-      "previous_close": 2.479,
-      "open": 2.495,
-      "high": 2.519,
-      "low": 2.452,
-      "change_percent": -0.6857603872529205,
-      "volume": 23730819.0,
-      "amount": 5913128592.0,
-      "updated_at": "2026-12-04T11:00:00+08:00",
-      "provider": "akshare",
-      "experimental": true,
-      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
-    },
-    {
-      "symbol": "518880.SHH",
-      "name": "黄金ETF华安",
-      "price": 7.551,
-      "previous_close": 7.499,
-      "open": 7.608,
-      "high": 7.627,
-      "low": 7.544,
-      "change_percent": 0.693425790105362,
-      "volume": 2311788.0,
-      "amount": 1755074187.0,
-      "updated_at": "2026-12-04T11:00:00+08:00",
-      "provider": "akshare",
-      "experimental": true,
-      "delay_note": "免费公开网页来源，可能延迟、中断或发生字段变化，不可作为可靠止损依据。"
-    }
-  ],
+  "new_risk_count": 0,
+  "quotes": [],
   "errors": [
     {
       "symbol": "510300.SHH",
@@ -66,6 +17,18 @@
     },
     {
       "symbol": "510500.SHH",
+      "message": "AKShare 15分钟线失败: Push2RateLimitError"
+    },
+    {
+      "symbol": "512890.SHH",
+      "message": "AKShare 15分钟线失败: Push2RateLimitError"
+    },
+    {
+      "symbol": "159915.SHZ",
+      "message": "AKShare 15分钟线失败: Push2RateLimitError"
+    },
+    {
+      "symbol": "518880.SHH",
       "message": "AKShare 15分钟线失败: Push2RateLimitError"
     }
   ],
